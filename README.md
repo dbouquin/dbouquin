@@ -1,4 +1,4 @@
-![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dbouquin&custom_title=Recent%20Commits&hide_border=true&theme=github-compact)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dbouquin&custom_title=Recent%20Commits&hide_border=true&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ```  python
 ─ Daina Bouquin─────────────────────────────      ─ Links ────────────────────────────────────
