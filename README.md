@@ -1,3 +1,5 @@
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dbouquin&custom_title=Recent%20Commits&hide_border=true&theme=github-compact)
+
 ```  python
 ─ Daina Bouquin─────────────────────────────      ─ Links ────────────────────────────────────
  Role ......... Senior Developer Advocate at       Website ...... dainabouquin.com
